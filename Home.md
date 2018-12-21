@@ -5,3 +5,10 @@
 
 
 * [Fiche 3 - Créer un composant graphique interactif] *à venir*
+
+# Les exemples de code avancé
+
+# Les liens intéressants (voire utiles !)
+
+* [**FlatIcons**](https://flaticons.net) : 2500 icônes libres pour vos projets
+* [**B-612**](http://b612-font.com) : une police de caractères pour l'aéronautique
