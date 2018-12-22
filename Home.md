@@ -4,7 +4,12 @@
 * [**Fiche 2** - Le Mode Android](https://github.com/truillet/processing/blob/master/fiches/Fiche_Processing_2_Mode_Android.pdf)
 * [**Fiche 3** - Créer un composant graphique interactif] *à venir*
 
-# Les exemples de code avancé
+# Les exemples de code 
+## niveau basique
+*à venir*
+
+## niveau avancé
+* usage de JSON avec OpenWeatherMap
 *à venir*
 
 # Les liens intéressants (voire utiles !)
