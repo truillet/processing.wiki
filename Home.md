@@ -9,8 +9,7 @@
 *à venir*
 
 ## niveau avancé
-* usage de JSON avec OpenWeatherMap
-*à venir*
+* [usage de JSON avec OpenWeatherMap](https://github.com/truillet/processing/blob/master/exemples/avance/JSONWeather.zip)
 
 # Les liens intéressants (voire utiles !)
 
