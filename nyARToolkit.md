@@ -1,7 +1,7 @@
 Utiliser nyARToolkit
 
 # Installation
-Aller sur la page de [nyARToolkit](https://github.com/nyatla/NyARToolkit-for-Processing/releases) le fichier zip de la dernière version de nyARToolkit (septembre 2017).
+Aller sur la page de [nyARToolkit](https://github.com/nyatla/NyARToolkit-for-Processing/releases) le fichier zip de la dernière version de nyARToolkit (septembre 2017) ([Lien direct](https://github.com/nyatla/NyARToolkit-for-Processing/releases/download/latest/nyar4psg.zip)).
 
 Dézipper le fichier dans le répertoire _libraries_ dans le répertoire de votre emplacement de sketchbook --> vous devriez avoir un nouveau répertoire nyar4psg qui apparaît dans ce répertoire. Relancer Processing et c'est prêt !
 
