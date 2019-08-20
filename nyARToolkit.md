@@ -24,3 +24,4 @@ Exporter ensuite les données (Menu "_Export | Save Feature Set files_")
 
 # Un exemple de code
 
+Placer les fichiers générés dans le répertoire "_data_" de votre sketch
