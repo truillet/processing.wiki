@@ -3,15 +3,22 @@ Utiliser nyARToolkit
 # Installation
 Aller sur la page de [nyARToolkit](https://github.com/nyatla/NyARToolkit-for-Processing/releases) le fichier zip de la dernière version de nyARToolkit (septembre 2017).
 
-Dézipper le fichier dans le répertoire _libraries_ dans le répertoire de votre emplacement de sketchbook
+Dézipper le fichier dans le répertoire _libraries_ dans le répertoire de votre emplacement de sketchbook --> vous devriez avoir un nouveau répertoire nyar4psg qui apparaît dans ce répertoire. Relancer Processing et c'est prêt !
+
 
 # Créer un modèle à partir d'une image
 
-Ouvrir à partir des exemples (Menu "Fichier | Exemples...", sous répertoire "Contributed Libraries | nyar4psg") le fichier **nftFilesGen** 
+Ouvrir à partir des exemples (Menu "Fichier | Exemples...", sous répertoire "Contributed Libraries | nyar4psg") le fichier **nftFilesGen** (cf. Figure 1). Lancer le sketch.
 
+![Lancer nftFilesGen](https://github.com/truillet/processing/blob/master/images/nyar4psg_repertoire.png) 
+**Figure 1** - Lancer ntfFilesGen 
 
+Il faut maintenant créer les modèles à partir d'un fichier image (que nous appellerons "_fichier_") . Importer une image (Menu "_Import | Load image_") et appuyer sur le bouton "_Make Feature Set_" (cf. Figure 2). 3 fichiers vont être créés : _fichier_.iset, _fichier_.fset et _fichier_.fset3
 
-3 fichiers vont être créés : fichier.iset, fichier.fset et fichier.fser3
+![interface ntfFileGenerator](https://github.com/truillet/processing/blob/master/images/nyar4psg_ntfFileGenerator.png) 
+**Figure 2** - l'interface ntfFileGenerator
+
+Exporter ensuite les données (Menu "_Export | Save Feature Set files_")
 
 # Un exemple de code
 
