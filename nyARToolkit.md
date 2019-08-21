@@ -24,6 +24,10 @@ Exporter ensuite les données (Menu "_Export | Save Feature Set files_")
 
 # Un exemple de code
 
-Placer les fichiers générés dans le répertoire "_data_" de votre sketch.
+Placer les fichiers générés dans le répertoire "_data_" de votre sketch. 
 
-Télécharger l'exemple suivant --> NFT_upssitech <-- avec le fichier image à reconnaître ici --> [upssitech.png](https://github.com/truillet/processing/blob/master/images/upssitech.png) <--
+Télécharger l'exemple suivant --> [NFT_upssitech.zip](https://github.com/truillet/processing/blob/master/exemples/avance/NFT_upssitech.zip) <-- avec le fichier image à reconnaître ici --> [upssitech.png](https://github.com/truillet/processing/blob/master/images/upssitech.png) <--
+
+<img src="https://github.com/truillet/processing/blob/master/images/sketch.png" width=400 alt="Un exemple de reconnaissance">
+
+**Figure 3** - Un exemple de reconnaissance
