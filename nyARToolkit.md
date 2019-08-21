@@ -10,13 +10,13 @@ Dézipper le fichier dans le répertoire _libraries_ dans le répertoire de votr
 
 Ouvrir à partir des exemples (Menu "Fichier | Exemples...", sous répertoire "Contributed Libraries | nyar4psg") le fichier **nftFilesGen** (cf. Figure 1). Lancer le sketch.
 
-![Lancer nftFilesGen](https://github.com/truillet/processing/blob/master/images/nyar4psg_repertoire.png) 
+<img src="https://github.com/truillet/processing/blob/master/images/nyar4psg_repertoire.png" width=400 alt="interface nftFilesGen">
 
 **Figure 1** - Lancer ntfFilesGen 
 
 Il faut maintenant créer les modèles à partir d'un fichier image (que nous appellerons "_fichier_") . Importer une image (Menu "_Import | Load image_") et appuyer sur le bouton "_Make Feature Set_" (cf. Figure 2). 3 fichiers vont être créés : _fichier_.iset, _fichier_.fset et _fichier_.fset3
 
-<img src="https://github.com/truillet/processing/blob/master/images/nyar4psg_nftFileGenerator.png" width=200 alt="interface nftFileGenerator">
+<img src="https://github.com/truillet/processing/blob/master/images/nyar4psg_nftFileGenerator.png" width=400 alt="interface nftFileGenerator">
 
 **Figure 2** - l'interface ntfFileGenerator
 
