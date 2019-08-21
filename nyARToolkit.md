@@ -26,4 +26,4 @@ Exporter ensuite les données (Menu "_Export | Save Feature Set files_")
 
 Placer les fichiers générés dans le répertoire "_data_" de votre sketch.
 
-Télécharger l'exemple suivant --> xxx avec le fichier image à reconnaître ici --> yyy
+Télécharger l'exemple suivant --> xxx <-- avec le fichier image à reconnaître ici --> ![upssitech.png](https://github.com/truillet/processing/blob/master/images/upssitech.png) <--
