@@ -16,7 +16,7 @@ Ouvrir à partir des exemples (Menu "Fichier | Exemples...", sous répertoire "C
 
 Il faut maintenant créer les modèles à partir d'un fichier image (que nous appellerons "_fichier_") . Importer une image (Menu "_Import | Load image_") et appuyer sur le bouton "_Make Feature Set_" (cf. Figure 2). 3 fichiers vont être créés : _fichier_.iset, _fichier_.fset et _fichier_.fset3
 
-![interface nftFileGenerator](https://github.com/truillet/processing/blob/master/images/nyar4psg_nftFileGenerator.png) 
+<img src="https://github.com/truillet/processing/blob/master/images/nyar4psg_nftFileGenerator.png" width=200 alt="interface nftFileGenerator">
 
 **Figure 2** - l'interface ntfFileGenerator
 
