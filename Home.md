@@ -15,3 +15,5 @@
 
 * [**FlatIcons**](https://flaticons.net) : 2500 icônes libres pour vos projets
 * [**B-612**](http://b612-font.com) : une police de caractères pour l'aéronautique
+* [**Happy Coding Processing**](https://happycoding.io/tutorials/processing)
+* [**Happy Coding p5js**](https://happycoding.io/tutorials/p5js)
